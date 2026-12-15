@@ -1,0 +1,6 @@
+phpcomposer:name=phpoffice/wmf
+phpcomposer:description=WMF - Manipulate WMF Images
+phpcomposer:Debian-require=php-common, php-common, php-gd
+phpcomposer:Debian-require-dev=phpunit, php-phpstan
+misc:Depends=
+misc:Pre-Depends=

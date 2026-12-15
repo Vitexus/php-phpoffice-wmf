@@ -1,0 +1,6 @@
+#!/usr/bin/make -f
+%:
+	dh $@ --with phpcomposer
+
+override_dh_auto_test:
+	appstreamcli validate --pedantic --no-net debian/php-phpoffice-wmf.metainfo.xml

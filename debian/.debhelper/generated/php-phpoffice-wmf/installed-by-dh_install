@@ -1,0 +1,5 @@
+./src/WMF/Exception
+./src/WMF/Reader
+./src/WMF/Renderer
+./debian/autoload.php
+./debian/php-phpoffice-wmf.metainfo.xml

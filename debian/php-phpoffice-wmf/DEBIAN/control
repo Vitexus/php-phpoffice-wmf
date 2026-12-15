@@ -1,0 +1,11 @@
+Package: php-phpoffice-wmf
+Version: 0.2.1-1
+Architecture: all
+Maintainer: Vítězslav Dvořák <vitezslav.dvorak@spojenet.cz>
+Installed-Size: 328
+Depends: php-gd, php-mbstring
+Section: php
+Priority: optional
+Homepage: https://github.com/PHPOffice/WMF
+Description: PHP library to read Windows Metafile images
+ PHPOffice WMF reads Windows Metafile (WMF, EMF and EMF+) images and renders them to raster images using GD.

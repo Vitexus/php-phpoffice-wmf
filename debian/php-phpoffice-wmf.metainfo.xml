@@ -1,0 +1,14 @@
+<component type="generic">
+  <id>cz.vitexsoftware.php-phpoffice-wmf</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>WMF</name>
+  <summary>PHP library to read Windows Metafile images</summary>
+  <description>
+    <p>PHPOffice WMF reads Windows Metafile (WMF, EMF and EMF+) images and renders them to raster images using GD.</p>
+  </description>
+  <developer id="cz.vitexsoftware">
+    <name>Vitex Software</name>
+  </developer>
+  <icon type="stock">package-x-generic</icon>
+</component>

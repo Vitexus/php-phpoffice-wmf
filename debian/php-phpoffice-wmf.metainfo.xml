@@ -7,6 +7,7 @@
   <description>
     <p>PHPOffice WMF reads Windows Metafile (WMF, EMF and EMF+) images and renders them to raster images using GD.</p>
   </description>
+  <url type="homepage">https://github.com/PHPOffice/WMF</url>
   <developer id="cz.vitexsoftware">
     <name>Vitex Software</name>
   </developer>
